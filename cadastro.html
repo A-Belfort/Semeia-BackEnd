@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semeia+ — Cadastro da demanda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cadastro-demanda">
+  <header class="topbar">
+    <div class="brand">
+      <img src="logo-semeia.png" alt="Logo Semeia+">
+    </div>
+    <nav>
+      <a href="acompanhamento.html">Acompanhamento</a>
+      <a href="portal-transparencia.html">Transparência</a>
+      <a href="perfil.html">Perfil</a>
+      <a href="quem-somos.html">Quem somos</a>
+      <a href="javascript:void(0)" onclick="logout()">Sair</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card" style="max-width:760px;margin:auto;">
+      <h1>Cadastro de demanda</h1>
+      <p class="help" id="saudacao">Cadastre uma nova solicitação abaixo.</p>
+        <div class="cols-2">
+          <div>
+            <label for="municipio">Municipio</label>
+            <input id="municipio" class="input">
+          </div>
+          <div>
+            <label for="uf">UF</label>
+            <input id="uf" class="input">
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;justify-content:flex-end;">
+          <button type="button" class="btn btn-secondary" onclick="window.location.href='acompanhamento.html'">Cancelar</button>
+          <button class="btn btn-primary" onclick="novaSolicitacao()">Enviar solicitação</button>
+        </div>
+    </section>
+  </main>
+
+
+  <footer>© 2025 Semeia+ — Agricultura familiar com rastreabilidade e transparência.</footer>
+  <div id="toast" class="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
